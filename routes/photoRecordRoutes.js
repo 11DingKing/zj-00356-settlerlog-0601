@@ -1,4 +1,4 @@
-const express = require('express');
+const express = require("express");
 const router = express.Router();
 const {
   getAllPhotoRecords,
@@ -8,25 +8,26 @@ const {
   deletePhotoRecord,
   addTags,
   removeTag,
-  getByTag
-} = require('../controllers/photoRecordController');
+  getByTag,
+  getFamiliesByIntersectingTags,
+} = require("../controllers/photoRecordController");
 
-router.route('/')
-  .get(getAllPhotoRecords)
-  .post(createPhotoRecord);
+router.route("/").get(getAllPhotoRecords).post(createPhotoRecord);
 
-router.route('/tag/:tag')
-  .get(getByTag);
+router.route("/tag/:tag").get(getByTag);
 
-router.route('/:id')
+router
+  .route("/families/by-intersecting-tags")
+  .get(getFamiliesByIntersectingTags);
+
+router
+  .route("/:id")
   .get(getPhotoRecordById)
   .put(updatePhotoRecord)
   .delete(deletePhotoRecord);
 
-router.route('/:id/tags')
-  .post(addTags);
+router.route("/:id/tags").post(addTags);
 
-router.route('/:id/tags/:tag')
-  .delete(removeTag);
+router.route("/:id/tags/:tag").delete(removeTag);
 
 module.exports = router;

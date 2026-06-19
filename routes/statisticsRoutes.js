@@ -1,4 +1,4 @@
-const express = require('express');
+const express = require("express");
 const router = express.Router();
 const {
   getOverallStats,
@@ -6,25 +6,25 @@ const {
   getStatsByTag,
   getPhotosPerCapita,
   getMostCompleteFamilies,
-  getSceneDistribution
-} = require('../controllers/statisticsController');
+  getSceneDistribution,
+  getTagYearlyGrowth,
+  getLongestSpanFamilies,
+} = require("../controllers/statisticsController");
 
-router.route('/overview')
-  .get(getOverallStats);
+router.route("/overview").get(getOverallStats);
 
-router.route('/by-relocation-year')
-  .get(getStatsByRelocationYear);
+router.route("/by-relocation-year").get(getStatsByRelocationYear);
 
-router.route('/by-tag')
-  .get(getStatsByTag);
+router.route("/by-tag").get(getStatsByTag);
 
-router.route('/photos-per-capita')
-  .get(getPhotosPerCapita);
+router.route("/photos-per-capita").get(getPhotosPerCapita);
 
-router.route('/most-complete-families')
-  .get(getMostCompleteFamilies);
+router.route("/most-complete-families").get(getMostCompleteFamilies);
 
-router.route('/scene-distribution')
-  .get(getSceneDistribution);
+router.route("/scene-distribution").get(getSceneDistribution);
+
+router.route("/tag-yearly-growth").get(getTagYearlyGrowth);
+
+router.route("/longest-span-families").get(getLongestSpanFamilies);
 
 module.exports = router;

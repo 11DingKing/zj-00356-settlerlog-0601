@@ -12,9 +12,9 @@
         "address": "闽宁镇福宁村1组1号"
       },
       "notes": "最早一批搬迁户，现在经营葡萄园",
-      "_id": "eb3a62fa5618af9095375daa",
-      "createdAt": "2026-06-18T23:07:01.964Z",
-      "updatedAt": "2026-06-18T23:07:01.964Z"
+      "_id": "cd10950cd9e33d8d11b4181b",
+      "createdAt": "2026-06-19T14:23:55.055Z",
+      "updatedAt": "2026-06-19T14:23:55.055Z"
     },
     {
       "familyName": "李",
@@ -28,9 +28,9 @@
         "address": "闽宁镇木兰村2组5号"
       },
       "notes": "儿子参军，女儿大学毕业在银川工作",
-      "_id": "5719aac8b12bf07dd0aee116",
-      "createdAt": "2026-06-18T23:07:01.964Z",
-      "updatedAt": "2026-06-18T23:07:01.964Z"
+      "_id": "31b2cf4243e8513ce2958d99",
+      "createdAt": "2026-06-19T14:23:55.055Z",
+      "updatedAt": "2026-06-19T14:23:55.055Z"
     },
     {
       "familyName": "王",
@@ -44,9 +44,9 @@
         "address": "闽宁镇园艺村3组8号"
       },
       "notes": "丈夫去世后独自拉扯三个孩子长大",
-      "_id": "b9c51f2a2ac2774db160793d",
-      "createdAt": "2026-06-18T23:07:01.964Z",
-      "updatedAt": "2026-06-18T23:07:01.964Z"
+      "_id": "5145ea74647537ddda6841c3",
+      "createdAt": "2026-06-19T14:23:55.055Z",
+      "updatedAt": "2026-06-19T14:23:55.055Z"
     },
     {
       "familyName": "张",
@@ -60,9 +60,9 @@
         "address": "闽宁镇武河村1组12号"
       },
       "notes": "三代同堂，经营家庭农场",
-      "_id": "985fd15956cd868c4768f6ea",
-      "createdAt": "2026-06-18T23:07:01.964Z",
-      "updatedAt": "2026-06-18T23:07:01.964Z"
+      "_id": "4354a31313978e6e1ec98e9b",
+      "createdAt": "2026-06-19T14:23:55.055Z",
+      "updatedAt": "2026-06-19T14:23:55.055Z"
     },
     {
       "familyName": "陈",
@@ -76,9 +76,9 @@
         "address": "闽宁镇福宁村4组20号"
       },
       "notes": "近年搬迁，开了一家农家乐",
-      "_id": "67a5705fce5b4ca444b621c4",
-      "createdAt": "2026-06-18T23:07:01.964Z",
-      "updatedAt": "2026-06-18T23:07:01.964Z"
+      "_id": "fc0f50e5b0b64222d5d97d6a",
+      "createdAt": "2026-06-19T14:23:55.055Z",
+      "updatedAt": "2026-06-19T14:23:55.055Z"
     },
     {
       "familyName": "刘",
@@ -92,14 +92,14 @@
         "address": "闽宁镇木兰村3组15号"
       },
       "notes": "在镇上开修理铺",
-      "_id": "6c30882fd57b65791c85d986",
-      "createdAt": "2026-06-18T23:07:01.964Z",
-      "updatedAt": "2026-06-18T23:07:01.964Z"
+      "_id": "86f61789598684594ff886ce",
+      "createdAt": "2026-06-19T14:23:55.055Z",
+      "updatedAt": "2026-06-19T14:23:55.055Z"
     }
   ],
   "photorecords": [
     {
-      "familyId": "eb3a62fa5618af9095375daa",
+      "familyId": "cd10950cd9e33d8d11b4181b",
       "photoYear": 1997,
       "photoDate": "1997-05-15T00:00:00.000Z",
       "scene": "土坯房前",
@@ -112,12 +112,12 @@
       ],
       "photographer": "谢兴昌",
       "location": "闽宁村",
-      "_id": "24fd113334a18e65c3cbe10d",
-      "createdAt": "2026-06-18T23:07:01.965Z",
-      "updatedAt": "2026-06-18T23:07:01.965Z"
+      "_id": "a1c3ed105adfa2409489902c",
+      "createdAt": "2026-06-19T14:23:55.056Z",
+      "updatedAt": "2026-06-19T14:23:55.056Z"
     },
     {
-      "familyId": "eb3a62fa5618af9095375daa",
+      "familyId": "cd10950cd9e33d8d11b4181b",
       "photoYear": 2005,
       "photoDate": "2005-10-01T00:00:00.000Z",
       "scene": "新居门口",
@@ -131,12 +131,12 @@
       ],
       "photographer": "县文化馆",
       "location": "福宁村",
-      "_id": "d7a156215dfeadb8f1fbd498",
-      "createdAt": "2026-06-18T23:07:01.965Z",
-      "updatedAt": "2026-06-18T23:07:01.965Z"
+      "_id": "515f4a38b24d67bb61eddc36",
+      "createdAt": "2026-06-19T14:23:55.056Z",
+      "updatedAt": "2026-06-19T14:23:55.056Z"
     },
     {
-      "familyId": "eb3a62fa5618af9095375daa",
+      "familyId": "cd10950cd9e33d8d11b4181b",
       "photoYear": 2012,
       "photoDate": "2012-09-01T00:00:00.000Z",
       "scene": "孩子上学",
@@ -149,12 +149,12 @@
       ],
       "photographer": "马文才",
       "location": "闽宁镇中心小学",
-      "_id": "bb7ce0d68152afe9d61351ab",
-      "createdAt": "2026-06-18T23:07:01.965Z",
-      "updatedAt": "2026-06-18T23:07:01.965Z"
+      "_id": "d9ca10817600043256362b13",
+      "createdAt": "2026-06-19T14:23:55.056Z",
+      "updatedAt": "2026-06-19T14:23:55.056Z"
     },
     {
-      "familyId": "eb3a62fa5618af9095375daa",
+      "familyId": "cd10950cd9e33d8d11b4181b",
       "photoYear": 2020,
       "photoDate": "2020-08-23T00:00:00.000Z",
       "scene": "新居门口",
@@ -168,12 +168,12 @@
       ],
       "photographer": "马晓燕",
       "location": "福宁村1组",
-      "_id": "ddec932821795d794c75e2eb",
-      "createdAt": "2026-06-18T23:07:01.965Z",
-      "updatedAt": "2026-06-18T23:07:01.965Z"
+      "_id": "a16b681711dc2bf3e7436b92",
+      "createdAt": "2026-06-19T14:23:55.056Z",
+      "updatedAt": "2026-06-19T14:23:55.056Z"
     },
     {
-      "familyId": "eb3a62fa5618af9095375daa",
+      "familyId": "cd10950cd9e33d8d11b4181b",
       "photoYear": 2024,
       "photoDate": "2024-05-01T00:00:00.000Z",
       "scene": "农田劳作",
@@ -186,12 +186,12 @@
       ],
       "photographer": "驻村第一书记",
       "location": "闽宁镇葡萄园",
-      "_id": "fdcc660e60c41e95ccf137b9",
-      "createdAt": "2026-06-18T23:07:01.965Z",
-      "updatedAt": "2026-06-18T23:07:01.965Z"
+      "_id": "2a75be8e883d166beb8fe217",
+      "createdAt": "2026-06-19T14:23:55.056Z",
+      "updatedAt": "2026-06-19T14:23:55.056Z"
     },
     {
-      "familyId": "5719aac8b12bf07dd0aee116",
+      "familyId": "31b2cf4243e8513ce2958d99",
       "photoYear": 2001,
       "photoDate": "2001-08-10T00:00:00.000Z",
       "scene": "土坯房前",
@@ -204,12 +204,12 @@
       ],
       "photographer": "村干部",
       "location": "木兰村",
-      "_id": "fd226236174c583729e9ee43",
-      "createdAt": "2026-06-18T23:07:01.965Z",
-      "updatedAt": "2026-06-18T23:07:01.965Z"
+      "_id": "0772ada7bf743751f6ce0ac9",
+      "createdAt": "2026-06-19T14:23:55.056Z",
+      "updatedAt": "2026-06-19T14:23:55.056Z"
     },
     {
-      "familyId": "5719aac8b12bf07dd0aee116",
+      "familyId": "31b2cf4243e8513ce2958d99",
       "photoYear": 2008,
       "photoDate": "2008-06-15T00:00:00.000Z",
       "scene": "孩子上学",
@@ -222,12 +222,12 @@
       ],
       "photographer": "县城照相馆",
       "location": "永宁县照相馆",
-      "_id": "98eceeb7a2b2ed1114da9f4e",
-      "createdAt": "2026-06-18T23:07:01.965Z",
-      "updatedAt": "2026-06-18T23:07:01.965Z"
+      "_id": "919b124b08a64b2012b54b58",
+      "createdAt": "2026-06-19T14:23:55.056Z",
+      "updatedAt": "2026-06-19T14:23:55.056Z"
     },
     {
-      "familyId": "5719aac8b12bf07dd0aee116",
+      "familyId": "31b2cf4243e8513ce2958d99",
       "photoYear": 2015,
       "photoDate": "2015-02-18T00:00:00.000Z",
       "scene": "新居门口",
@@ -241,12 +241,12 @@
       ],
       "photographer": "侄子",
       "location": "木兰村2组",
-      "_id": "1c73bb253cb49ef1161acb42",
-      "createdAt": "2026-06-18T23:07:01.965Z",
-      "updatedAt": "2026-06-18T23:07:01.965Z"
+      "_id": "7f5a0ddac0c47a81b3b2ef56",
+      "createdAt": "2026-06-19T14:23:55.056Z",
+      "updatedAt": "2026-06-19T14:23:55.056Z"
     },
     {
-      "familyId": "5719aac8b12bf07dd0aee116",
+      "familyId": "31b2cf4243e8513ce2958d99",
       "photoYear": 2022,
       "photoDate": "2022-10-05T00:00:00.000Z",
       "scene": "婚礼",
@@ -260,12 +260,12 @@
       ],
       "photographer": "婚庆公司",
       "location": "闽宁镇文化广场",
-      "_id": "220b26c84278189ab389100e",
-      "createdAt": "2026-06-18T23:07:01.965Z",
-      "updatedAt": "2026-06-18T23:07:01.965Z"
+      "_id": "662fe5e0dedaf4435eb94a86",
+      "createdAt": "2026-06-19T14:23:55.056Z",
+      "updatedAt": "2026-06-19T14:23:55.056Z"
     },
     {
-      "familyId": "b9c51f2a2ac2774db160793d",
+      "familyId": "5145ea74647537ddda6841c3",
       "photoYear": 2005,
       "photoDate": "2005-03-20T00:00:00.000Z",
       "scene": "土坯房前",
@@ -278,12 +278,12 @@
       ],
       "photographer": "村干部",
       "location": "园艺村",
-      "_id": "67aa035df6021c4b79f65a5d",
-      "createdAt": "2026-06-18T23:07:01.965Z",
-      "updatedAt": "2026-06-18T23:07:01.965Z"
+      "_id": "9c9c3863665e8f2d34b66d9a",
+      "createdAt": "2026-06-19T14:23:55.056Z",
+      "updatedAt": "2026-06-19T14:23:55.056Z"
     },
     {
-      "familyId": "b9c51f2a2ac2774db160793d",
+      "familyId": "5145ea74647537ddda6841c3",
       "photoYear": 2010,
       "photoDate": "2010-09-01T00:00:00.000Z",
       "scene": "孩子上学",
@@ -296,12 +296,12 @@
       ],
       "photographer": "王秀兰",
       "location": "园艺村小学",
-      "_id": "15ecafdac04552846558c3d6",
-      "createdAt": "2026-06-18T23:07:01.965Z",
-      "updatedAt": "2026-06-18T23:07:01.965Z"
+      "_id": "ddf2532c3b379d7323724be1",
+      "createdAt": "2026-06-19T14:23:55.056Z",
+      "updatedAt": "2026-06-19T14:23:55.056Z"
     },
     {
-      "familyId": "b9c51f2a2ac2774db160793d",
+      "familyId": "5145ea74647537ddda6841c3",
       "photoYear": 2018,
       "photoDate": "2018-05-12T00:00:00.000Z",
       "scene": "新居门口",
@@ -315,12 +315,12 @@
       ],
       "photographer": "大儿子",
       "location": "园艺村3组",
-      "_id": "ce0ecb80895903028df0757e",
-      "createdAt": "2026-06-18T23:07:01.965Z",
-      "updatedAt": "2026-06-18T23:07:01.965Z"
+      "_id": "dac8ffae3dd9f5de76425bda",
+      "createdAt": "2026-06-19T14:23:55.056Z",
+      "updatedAt": "2026-06-19T14:23:55.056Z"
     },
     {
-      "familyId": "985fd15956cd868c4768f6ea",
+      "familyId": "4354a31313978e6e1ec98e9b",
       "photoYear": 1999,
       "photoDate": "1999-07-01T00:00:00.000Z",
       "scene": "土坯房前",
@@ -333,12 +333,12 @@
       ],
       "photographer": "乡干部",
       "location": "武河村",
-      "_id": "5e33d6dcd46d233c664b0869",
-      "createdAt": "2026-06-18T23:07:01.965Z",
-      "updatedAt": "2026-06-18T23:07:01.965Z"
+      "_id": "09cabad7588f29108de90e15",
+      "createdAt": "2026-06-19T14:23:55.056Z",
+      "updatedAt": "2026-06-19T14:23:55.056Z"
     },
     {
-      "familyId": "985fd15956cd868c4768f6ea",
+      "familyId": "4354a31313978e6e1ec98e9b",
       "photoYear": 2006,
       "photoDate": "2006-02-17T00:00:00.000Z",
       "scene": "节日聚会",
@@ -351,12 +351,12 @@
       ],
       "photographer": "张德福",
       "location": "武河村家中",
-      "_id": "534192981a9f7069b218e4d6",
-      "createdAt": "2026-06-18T23:07:01.965Z",
-      "updatedAt": "2026-06-18T23:07:01.965Z"
+      "_id": "6e879a289dd953f8ef936d53",
+      "createdAt": "2026-06-19T14:23:55.056Z",
+      "updatedAt": "2026-06-19T14:23:55.056Z"
     },
     {
-      "familyId": "985fd15956cd868c4768f6ea",
+      "familyId": "4354a31313978e6e1ec98e9b",
       "photoYear": 2014,
       "photoDate": "2014-10-01T00:00:00.000Z",
       "scene": "新居门口",
@@ -370,12 +370,12 @@
       ],
       "photographer": "邻居",
       "location": "武河村1组",
-      "_id": "5b6a543d0c087173176201d8",
-      "createdAt": "2026-06-18T23:07:01.965Z",
-      "updatedAt": "2026-06-18T23:07:01.965Z"
+      "_id": "bad5f8f13c953d50d7d7547c",
+      "createdAt": "2026-06-19T14:23:55.056Z",
+      "updatedAt": "2026-06-19T14:23:55.056Z"
     },
     {
-      "familyId": "985fd15956cd868c4768f6ea",
+      "familyId": "4354a31313978e6e1ec98e9b",
       "photoYear": 2023,
       "photoDate": "2023-09-10T00:00:00.000Z",
       "scene": "农田劳作",
@@ -388,12 +388,12 @@
       ],
       "photographer": "收割机手",
       "location": "张家家庭农场",
-      "_id": "25bed4f2a423885cef192d59",
-      "createdAt": "2026-06-18T23:07:01.965Z",
-      "updatedAt": "2026-06-18T23:07:01.965Z"
+      "_id": "841e42b41dd586e7acaaf2f9",
+      "createdAt": "2026-06-19T14:23:55.056Z",
+      "updatedAt": "2026-06-19T14:23:55.056Z"
     },
     {
-      "familyId": "67a5705fce5b4ca444b621c4",
+      "familyId": "fc0f50e5b0b64222d5d97d6a",
       "photoYear": 2008,
       "photoDate": "2008-11-15T00:00:00.000Z",
       "scene": "土坯房前",
@@ -406,12 +406,12 @@
       ],
       "photographer": "房东",
       "location": "福宁村",
-      "_id": "f58fbc7bfe042432eb523ab7",
-      "createdAt": "2026-06-18T23:07:01.965Z",
-      "updatedAt": "2026-06-18T23:07:01.965Z"
+      "_id": "281d3af2d20e0285159d62e5",
+      "createdAt": "2026-06-19T14:23:55.056Z",
+      "updatedAt": "2026-06-19T14:23:55.056Z"
     },
     {
-      "familyId": "67a5705fce5b4ca444b621c4",
+      "familyId": "fc0f50e5b0b64222d5d97d6a",
       "photoYear": 2016,
       "photoDate": "2016-06-01T00:00:00.000Z",
       "scene": "孩子上学",
@@ -424,12 +424,12 @@
       ],
       "photographer": "陈宝强",
       "location": "福宁村小学",
-      "_id": "22d24de883d41e23ec830586",
-      "createdAt": "2026-06-18T23:07:01.965Z",
-      "updatedAt": "2026-06-18T23:07:01.965Z"
+      "_id": "b4dc527cff0b7890ed600571",
+      "createdAt": "2026-06-19T14:23:55.056Z",
+      "updatedAt": "2026-06-19T14:23:55.056Z"
     },
     {
-      "familyId": "67a5705fce5b4ca444b621c4",
+      "familyId": "fc0f50e5b0b64222d5d97d6a",
       "photoYear": 2021,
       "photoDate": "2021-05-01T00:00:00.000Z",
       "scene": "新居门口",
@@ -444,12 +444,12 @@
       ],
       "photographer": "第一批客人",
       "location": "福宁村4组",
-      "_id": "5accd3033a03c9b618eb06a5",
-      "createdAt": "2026-06-18T23:07:01.965Z",
-      "updatedAt": "2026-06-18T23:07:01.965Z"
+      "_id": "c3e052bfe34c10a87f97510a",
+      "createdAt": "2026-06-19T14:23:55.056Z",
+      "updatedAt": "2026-06-19T14:23:55.056Z"
     },
     {
-      "familyId": "6c30882fd57b65791c85d986",
+      "familyId": "86f61789598684594ff886ce",
       "photoYear": 2003,
       "photoDate": "2003-04-18T00:00:00.000Z",
       "scene": "土坯房前",
@@ -462,12 +462,12 @@
       ],
       "photographer": "老乡",
       "location": "木兰村",
-      "_id": "894cf584501a43a42a3bffbe",
-      "createdAt": "2026-06-18T23:07:01.965Z",
-      "updatedAt": "2026-06-18T23:07:01.965Z"
+      "_id": "122bb1a4b91d7f472ee07260",
+      "createdAt": "2026-06-19T14:23:55.056Z",
+      "updatedAt": "2026-06-19T14:23:55.056Z"
     },
     {
-      "familyId": "6c30882fd57b65791c85d986",
+      "familyId": "86f61789598684594ff886ce",
       "photoYear": 2011,
       "photoDate": "2011-03-15T00:00:00.000Z",
       "scene": "新居门口",
@@ -481,12 +481,12 @@
       ],
       "photographer": "老顾客",
       "location": "木兰村3组",
-      "_id": "568b23f33b070a3c22220104",
-      "createdAt": "2026-06-18T23:07:01.965Z",
-      "updatedAt": "2026-06-18T23:07:01.965Z"
+      "_id": "b28f216cc897e7a23c15b71e",
+      "createdAt": "2026-06-19T14:23:55.056Z",
+      "updatedAt": "2026-06-19T14:23:55.056Z"
     },
     {
-      "familyId": "6c30882fd57b65791c85d986",
+      "familyId": "86f61789598684594ff886ce",
       "photoYear": 2019,
       "photoDate": "2019-08-20T00:00:00.000Z",
       "scene": "孩子上学",
@@ -500,12 +500,12 @@
       ],
       "photographer": "路人",
       "location": "宁夏大学",
-      "_id": "5c623935934998616b1e4199",
-      "createdAt": "2026-06-18T23:07:01.965Z",
-      "updatedAt": "2026-06-18T23:07:01.965Z"
+      "_id": "f1898c1c2440735ccdffab4a",
+      "createdAt": "2026-06-19T14:23:55.056Z",
+      "updatedAt": "2026-06-19T14:23:55.056Z"
     },
     {
-      "familyId": "6c30882fd57b65791c85d986",
+      "familyId": "86f61789598684594ff886ce",
       "photoYear": 2024,
       "photoDate": "2024-02-10T00:00:00.000Z",
       "scene": "节日聚会",
@@ -519,13 +519,13 @@
       ],
       "photographer": "邻居小孩",
       "location": "木兰村家中",
-      "_id": "174aaffc5f8995cbc092b199",
-      "createdAt": "2026-06-18T23:07:01.965Z",
-      "updatedAt": "2026-06-18T23:07:01.965Z"
+      "_id": "3000d571e74d18226bf61f9b",
+      "createdAt": "2026-06-19T14:23:55.056Z",
+      "updatedAt": "2026-06-19T14:23:55.056Z"
     }
   ],
   "_meta": {
-    "createdAt": "2026-06-18T23:07:01.963Z",
-    "updatedAt": "2026-06-18T23:07:01.965Z"
+    "createdAt": "2026-06-19T14:23:55.055Z",
+    "updatedAt": "2026-06-19T14:23:55.057Z"
   }
 }

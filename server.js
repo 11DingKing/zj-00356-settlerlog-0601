@@ -516,13 +516,17 @@ async function startServer() {
   ║   GET  /api/families           - 家庭列表                ║
   ║   GET  /api/families/:id       - 家庭详情                ║
   ║   GET  /api/families/:id/timeline - 家庭时间线           ║
+  ║   GET  /api/families/:id/compare  - 家庭今昔对比         ║
   ║   GET  /api/photo-records      - 照片记录列表            ║
+  ║   GET  /api/photo-records/families/by-intersecting-tags - 标签交叉筛选║
   ║   GET  /api/tags               - 标签统计                ║
   ║   GET  /api/tags/:tag          - 按标签查询              ║
   ║   GET  /api/statistics/overview - 总体统计               ║
   ║   GET  /api/statistics/by-relocation-year - 按年份统计   ║
   ║   GET  /api/statistics/by-tag - 按标签统计               ║
   ║   GET  /api/statistics/most-complete-families - 完整度排名║
+  ║   GET  /api/statistics/tag-yearly-growth - 主题逐年增长   ║
+  ║   GET  /api/statistics/longest-span-families - 跨度排名   ║
   ║                                                        ║
   ║   数据文件: data/database.json                         ║
   ║   重置数据: 删除 data/database.json 后重启              ║
