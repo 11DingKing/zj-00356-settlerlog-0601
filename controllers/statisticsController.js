@@ -1,6 +1,7 @@
 const Family = require("../models/Family");
 const PhotoRecord = require("../models/PhotoRecord");
 const { TAGS } = require("../models/constants");
+const FamilyStatsAggregator = require("../utils/familyStatsAggregator");
 
 exports.getOverallStats = async (req, res, next) => {
   try {
@@ -68,51 +69,14 @@ exports.getOverallStats = async (req, res, next) => {
 
 exports.getStatsByRelocationYear = async (req, res, next) => {
   try {
-    const result = await Family.aggregate([
-      {
-        $lookup: {
-          from: "photorecords",
-          localField: "_id",
-          foreignField: "familyId",
-          as: "photos",
-        },
+    const result = await FamilyStatsAggregator.aggregate({
+      groupBy: "relocationYear",
+      groupOptions: {
+        includeFamilies: true,
+        outputFieldName: "year",
       },
-      {
-        $group: {
-          _id: "$relocationYear",
-          familyCount: { $sum: 1 },
-          totalPhotos: { $sum: { $size: "$photos" } },
-          avgFamilySize: { $avg: "$currentFamilySize" },
-          families: {
-            $push: {
-              _id: "$_id",
-              familyName: "$familyName",
-              headOfHousehold: "$headOfHousehold",
-              origin: "$origin",
-              photoCount: { $size: "$photos" },
-            },
-          },
-        },
-      },
-      {
-        $project: {
-          year: "$_id",
-          familyCount: 1,
-          totalPhotos: 1,
-          avgPhotosPerFamily: {
-            $cond: [
-              { $eq: ["$familyCount", 0] },
-              0,
-              { $round: [{ $divide: ["$totalPhotos", "$familyCount"] }, 2] },
-            ],
-          },
-          avgFamilySize: { $round: ["$avgFamilySize", 1] },
-          families: 1,
-          _id: 0,
-        },
-      },
-      { $sort: { year: 1 } },
-    ]);
+      sort: { year: 1 },
+    });
 
     res.status(200).json({
       success: true,
@@ -166,39 +130,25 @@ exports.getStatsByTag = async (req, res, next) => {
 
 exports.getPhotosPerCapita = async (req, res, next) => {
   try {
-    const result = await Family.aggregate([
-      {
-        $lookup: {
-          from: "photorecords",
-          localField: "_id",
-          foreignField: "familyId",
-          as: "photos",
+    const result = await FamilyStatsAggregator.aggregate({
+      includeBaseFamily: true,
+      includePhotoCount: true,
+      extraProjectFields: {
+        photosPerCapita: {
+          $cond: [
+            { $eq: ["$currentFamilySize", 0] },
+            0,
+            {
+              $round: [
+                { $divide: [{ $size: "$photos" }, "$currentFamilySize"] },
+                2,
+              ],
+            },
+          ],
         },
       },
-      {
-        $project: {
-          familyName: 1,
-          headOfHousehold: 1,
-          origin: 1,
-          relocationYear: 1,
-          currentFamilySize: 1,
-          photoCount: { $size: "$photos" },
-          photosPerCapita: {
-            $cond: [
-              { $eq: ["$currentFamilySize", 0] },
-              0,
-              {
-                $round: [
-                  { $divide: [{ $size: "$photos" }, "$currentFamilySize"] },
-                  2,
-                ],
-              },
-            ],
-          },
-        },
-      },
-      { $sort: { photosPerCapita: -1 } },
-    ]);
+      sort: { photosPerCapita: -1 },
+    });
 
     const totalPhotos = result.reduce((sum, f) => sum + f.photoCount, 0);
     const totalPopulation = result.reduce(
@@ -227,85 +177,15 @@ exports.getMostCompleteFamilies = async (req, res, next) => {
   try {
     const { limit = 10 } = req.query;
 
-    const result = await Family.aggregate([
-      {
-        $lookup: {
-          from: "photorecords",
-          localField: "_id",
-          foreignField: "familyId",
-          as: "photos",
-        },
-      },
-      {
-        $project: {
-          familyName: 1,
-          headOfHousehold: 1,
-          origin: 1,
-          relocationYear: 1,
-          currentResidence: 1,
-          currentFamilySize: 1,
-          photoCount: { $size: "$photos" },
-          yearRange: {
-            $cond: [
-              { $gt: [{ $size: "$photos" }, 0] },
-              {
-                $subtract: [
-                  { $max: "$photos.photoYear" },
-                  { $min: "$photos.photoYear" },
-                ],
-              },
-              0,
-            ],
-          },
-          minYear: {
-            $cond: [
-              { $gt: [{ $size: "$photos" }, 0] },
-              { $min: "$photos.photoYear" },
-              null,
-            ],
-          },
-          maxYear: {
-            $cond: [
-              { $gt: [{ $size: "$photos" }, 0] },
-              { $max: "$photos.photoYear" },
-              null,
-            ],
-          },
-          uniqueTags: {
-            $size: {
-              $reduce: {
-                input: "$photos",
-                initialValue: [],
-                in: { $setUnion: ["$$value", "$$this.tags"] },
-              },
-            },
-          },
-          scenes: {
-            $size: {
-              $reduce: {
-                input: "$photos",
-                initialValue: [],
-                in: { $setUnion: ["$$value", ["$$this.scene"]] },
-              },
-            },
-          },
-        },
-      },
-      {
-        $addFields: {
-          completenessScore: {
-            $add: [
-              { $multiply: ["$photoCount", 2] },
-              { $multiply: ["$yearRange", 3] },
-              { $multiply: ["$uniqueTags", 5] },
-              { $multiply: ["$scenes", 4] },
-            ],
-          },
-        },
-      },
-      { $sort: { completenessScore: -1, photoCount: -1 } },
-      { $limit: parseInt(limit) },
-    ]);
+    const result = await FamilyStatsAggregator.aggregate({
+      includeBaseFamily: true,
+      includePhotoCount: true,
+      includeYearRange: true,
+      includeTagScene: true,
+      includeCompletenessScore: true,
+      sort: { completenessScore: -1, photoCount: -1 },
+      limit: parseInt(limit),
+    });
 
     res.status(200).json({
       success: true,
@@ -478,98 +358,19 @@ exports.getLongestSpanFamilies = async (req, res, next) => {
   try {
     const { limit = 10, minSpan = 0 } = req.query;
 
-    const result = await Family.aggregate([
-      {
-        $lookup: {
-          from: "photorecords",
-          localField: "_id",
-          foreignField: "familyId",
-          as: "photos",
-        },
+    const baseResult = await FamilyStatsAggregator.aggregate({
+      includeBaseFamily: true,
+      includePhotoCount: true,
+      includeYearRange: true,
+      includeTagScene: true,
+      includePhotoYearSpan: true,
+      postMatch: {
+        photoCount: { $gt: 0 },
+        photoYearSpan: { $gte: Number(minSpan) },
       },
-      {
-        $project: {
-          familyName: 1,
-          headOfHousehold: 1,
-          origin: 1,
-          currentResidence: 1,
-          relocationYear: 1,
-          currentFamilySize: 1,
-          photoCount: { $size: "$photos" },
-          firstPhotoYear: {
-            $cond: [
-              { $gt: [{ $size: "$photos" }, 0] },
-              { $min: "$photos.photoYear" },
-              null,
-            ],
-          },
-          lastPhotoYear: {
-            $cond: [
-              { $gt: [{ $size: "$photos" }, 0] },
-              { $max: "$photos.photoYear" },
-              null,
-            ],
-          },
-          allTags: {
-            $reduce: {
-              input: "$photos",
-              initialValue: [],
-              in: { $setUnion: ["$$value", "$$this.tags"] },
-            },
-          },
-          allScenes: {
-            $reduce: {
-              input: "$photos",
-              initialValue: [],
-              in: { $setUnion: ["$$value", ["$$this.scene"]] },
-            },
-          },
-          familySizeAtFirst: {
-            $cond: [
-              { $gt: [{ $size: "$photos" }, 0] },
-              (() => {
-                const firstYear = Math.min(...[]);
-                return null;
-              })(),
-              null,
-            ],
-          },
-        },
-      },
-      {
-        $addFields: {
-          photoYearSpan: {
-            $cond: [
-              { $and: ["$firstPhotoYear", "$lastPhotoYear"] },
-              { $subtract: ["$lastPhotoYear", "$firstPhotoYear"] },
-              0,
-            ],
-          },
-          yearsFromRelocationToFirst: {
-            $cond: [
-              "$firstPhotoYear",
-              { $subtract: ["$firstPhotoYear", "$relocationYear"] },
-              null,
-            ],
-          },
-          yearsFromRelocationToLast: {
-            $cond: [
-              "$lastPhotoYear",
-              { $subtract: ["$lastPhotoYear", "$relocationYear"] },
-              null,
-            ],
-          },
-        },
-      },
-      {
-        $match: {
-          photoCount: { $gt: 0 },
-          photoYearSpan: { $gte: Number(minSpan) },
-        },
-      },
-      { $sort: { photoYearSpan: -1, photoCount: -1 } },
-      { $limit: parseInt(limit) },
-    ]);
+      sort: { photoYearSpan: -1, photoCount: -1 },
+      limit: parseInt(limit),
+    });
 
     const allPhotos = await PhotoRecord.aggregate([
       {
@@ -593,7 +394,7 @@ exports.getLongestSpanFamilies = async (req, res, next) => {
       photoMap.set(String(ap._id), sorted);
     });
 
-    const enriched = result.map((f) => {
+    const enriched = baseResult.map((f) => {
       const idStr = String(f._id);
       const records = photoMap.get(idStr) || [];
       const firstRec = records[0] || null;
